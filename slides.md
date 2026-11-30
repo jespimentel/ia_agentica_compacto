@@ -105,7 +105,7 @@ table {
 ## Alternativas
 
 - Docling e Markitdown (a estrutura importa)
-- [Tesseract > md](https://github.com/jespimentel/pdf-to-md-ocr-colab/blob/main/pdf_to_md_ocr_colab.ipynb)
+- Tesseract > Markdown ([Script](https://github.com/jespimentel/pdf_para_md) | [Colab](https://github.com/jespimentel/pdf-to-md-ocr-colab/blob/main/pdf_to_md_ocr_colab.ipynb))
 
 ![bg right fit](img/ocr.jpg)
 <!-- _footer: "Fonte: o autor." -->
